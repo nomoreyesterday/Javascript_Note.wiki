@@ -85,6 +85,33 @@ World
 |ทางสตริง|	+	|การต่อสตริง
 |ทางบูลีน|	&, \|\|	|, ^, ~, <<, >>, >>>`
 
+<html>
+<body>
+<!--StartFragment-->
+
+Operator | ความหมาย
+-- | --
++ | เพิ่มค่า (Addition)
+- | ลบค่า (Subtraction)
+* | คูณค่า (Multiplication)
+/ | หารค่า (Division)
+% | หารเอาเศษ (Modulo)
+** | ยกกำลัง (Exponentiation)
+= | เท่ากับ (Equality)
+!= | ไม่เท่ากับ (Not equal)
+> | มากกว่า (Greater than)
+< | น้อยกว่า (Less than)
+>= | มากกว่าหรือเท่ากับ (Greater than or equal to)
+<= | น้อยกว่าหรือเท่ากับ (Less than or equal to)
+and | และ (And)
+or | หรือ (Or)
+not | ไม่ (Not)
+in | ใน (In)
+not in | ไม่ใน (Not in)
+
+<!--EndFragment-->
+</body>
+</html>
 
 `console.log(3 > 2)`
 

@@ -7,7 +7,7 @@
 `1.11`
 
 ### Exponent of the number
-`1.999e8`
+`1.111e8`
 
 ** e8 = 10^8
 

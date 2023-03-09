@@ -32,7 +32,13 @@ and the second stands for multiplication.
 
 **pair of `` "" ''
 
+### New line
 `"Hello\nWorld"`
+//output 
+
+Hello
+
+World
 
 "A newline character is written like \"\\n\"."
 ### Concatenate

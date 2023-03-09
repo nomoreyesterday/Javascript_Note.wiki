@@ -1,18 +1,18 @@
 # Values, Types, and Operators
 
 ### Numbers
-13
+`13`
 
 ### Fractional numbers
-9.81
+`9.81`
 
 ### Exponent of the number
-2.998e8
+`2.998e8`
 ** e8 = 10^8
 
 ### Arithmetic
-1 + 2 * 3
-(1 + 2) * 3
+`1 + 2 * 3`
+`(1 + 2) * 3`
 The + and * symbols are called operators. 
 The first stands for addition, 
 and the second stands for multiplication.

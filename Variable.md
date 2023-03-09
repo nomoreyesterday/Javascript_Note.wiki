@@ -66,6 +66,35 @@ World
 
 // → string
 
+`console.log(- (10 - 2))`
+
+// → -8
+
+## Boolean values
+`true` `false`
+
+### Comparison
+
+`console.log(3 > 2)`
+
+// → true
+
+`console.log(3 < 2)`
+
+// → false
+
+in a dictionary: uppercase letters are always “less” than lowercase ones, so "Z" < "a"
+
+`console.log("Aardvark" < "Zoroaster")`
+
+// → true
+
+
+
+
+
+
+
 Summary
 JavaScript values: numbers, strings, Booleans, and undefined values.
 

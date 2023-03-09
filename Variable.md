@@ -84,7 +84,8 @@ World
 // → false
 
 in a dictionary: uppercase letters are always “less” than lowercase ones, so "Z" < "a"
-** to make it easy you can assume a = 1 , z = 26 and compare like this you will see the picutre
+** to make it easy you can assume a = 1 , z = 26 and compare like this you will see
+
 `console.log("Aardvark" < "Zoroaster")`
 
 // → true

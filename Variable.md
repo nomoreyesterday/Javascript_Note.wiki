@@ -50,8 +50,13 @@ World
 Hello World
 ```
 
+### Strings written with single or double quotes 
+`"half of 100 is ${100 / 2}"`
 
-`console.log("Hello World")`
+//Output half of 100 is 50
+
+
+
 
 Summary
 JavaScript values: numbers, strings, Booleans, and undefined values.

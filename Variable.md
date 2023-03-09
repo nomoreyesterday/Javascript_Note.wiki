@@ -7,7 +7,7 @@
 `9.81`
 
 ### Exponent of the number
-`2.998e8`
+`1.999e8`
 ** e8 = 10^8
 
 ### Arithmetic
@@ -16,9 +16,6 @@
 The + and * symbols are called operators. 
 The first stands for addition, 
 and the second stands for multiplication.
-
-`console.log("Hello World")`
-
 
 ### String
 ``Hello World`
@@ -31,3 +28,7 @@ pair of ``, "", ''
 "This is the first line\nAnd this is the second"
 
 "A newline character is written like \"\\n\"."
+
+`console.log("Hello World")`
+
+

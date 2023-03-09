@@ -35,7 +35,7 @@ and the second stands for multiplication.
 ### New line
 `"Hello\nWorld"`
 
-//Output
+//output
 ```
 Hello
 World
@@ -45,15 +45,15 @@ World
 
 `"Hello" + " World"`
 
-//Output
-```
-Hello World
-```
+//`Hello World`
+
+
+
 
 ### Strings written with single or double quotes 
 `"half of 100 is ${100 / 2}"`
 
-//Output half of 100 is 50
+//half of 100 is 50
 
 
 

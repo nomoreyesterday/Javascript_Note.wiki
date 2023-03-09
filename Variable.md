@@ -1,6 +1,6 @@
 # Values, Types, and Operators
 
-### Numbers
+## Numbers
 `13`
 
 ### Fractional numbers

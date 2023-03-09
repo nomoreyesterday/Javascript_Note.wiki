@@ -1,30 +1,29 @@
 # Values, Types, and Operators
 
-## Numbers
-
+### Numbers
 13
 
-## Fractional numbers
-
+### Fractional numbers
 9.81
 
-## Exponent of the number
-
+### Exponent of the number
 2.998e8
+** e8 = 10^8
 
-## Arithmetic
-
-100 + 4 * 11
-
-(100 + 4) * 11
+### Arithmetic
+1 + 2 * 3
+(1 + 2) * 3
+The + and * symbols are called operators. 
+The first stands for addition, 
+and the second stands for multiplication.
 
 `console.log("Hello World")`
 
 
 ## String
-``Down on the sea`
-"Lie on the ocean"
-'Float on the ocean'
+``Hello World`
+"Hello World"
+'Hello World'
 `
 
 "This is the first line\nAnd this is the second"

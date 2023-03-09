@@ -58,7 +58,7 @@ World
 
 
 ### Unary operators
-`console.log(typeof 4.5)`
+`console.log(typeof 4.5)`_
 // → number
 `console.log(typeof "x")`
 // → string

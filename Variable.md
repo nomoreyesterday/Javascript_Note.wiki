@@ -35,17 +35,16 @@ and the second stands for multiplication.
 ### New line
 `"Hello\nWorld"`
 
-//output
-```
+//
 Hello
 World
-```
+
 "A newline character is written like \"\\n\"
 ### Concatenate
 
 `"Hello" + " World"`
 
-//`Hello World`
+//Hello World
 
 
 

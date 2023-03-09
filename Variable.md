@@ -35,7 +35,7 @@ and the second stands for multiplication.
 ### New line
 `"Hello\nWorld"`
 
-//
+// →
 
 Hello
 
@@ -46,7 +46,7 @@ World
 
 `"Hello" + " World"`
 
-//Hello World
+// → Hello World
 
 
 
@@ -54,10 +54,14 @@ World
 ### Strings written with single or double quotes 
 `"half of 100 is ${100 / 2}"`
 
-//half of 100 is 50
+// → half of 100 is 50
 
 
-
+### Unary operators
+`console.log(typeof 4.5)`
+// → number
+`console.log(typeof "x")`
+// → string
 
 Summary
 JavaScript values: numbers, strings, Booleans, and undefined values.

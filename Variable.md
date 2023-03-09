@@ -1,10 +1,10 @@
 # Values, Types, and Operators
 
 ## Numbers
-`13`
+`1`
 
 ### Fractional numbers
-`9.81`
+`1.11`
 
 ### Exponent of the number
 `1.999e8`

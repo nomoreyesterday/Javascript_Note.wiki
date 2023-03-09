@@ -8,6 +8,7 @@
 
 ### Exponent of the number
 `1.999e8`
+
 ** e8 = 10^8
 
 ### Arithmetic
@@ -22,12 +23,12 @@ The first stands for addition,
 and the second stands for multiplication.
 
 ## String
-`    `Hello World`    
+````Hello World`    
 
 `"Hello World"`
 
 `'Hello World'`
-`
+```
 
 `"Hello\nWorld"`
 

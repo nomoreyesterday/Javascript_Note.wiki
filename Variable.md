@@ -53,4 +53,7 @@ Hello World
 
 `console.log("Hello World")`
 
+Summary
+JavaScript values: numbers, strings, Booleans, and undefined values.
+
 

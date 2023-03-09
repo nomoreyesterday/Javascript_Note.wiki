@@ -43,7 +43,12 @@ World
 "A newline character is written like \"\\n\"
 ### Concatenate
 
-`"Hello" + "World"`
+`"Hello" + " World"`
+
+//output 
+```
+Hello World
+```
 
 
 `console.log("Hello World")`

@@ -29,11 +29,13 @@ and the second stands for multiplication.
 `'Hello World'`
 
 
-pair of ````, `""`, `''`
-
-"This is the first line\nAnd this is the second"
+"Hello\nWorld"
 
 "A newline character is written like \"\\n\"."
+## Concatenate
+
+`"Hello" + "World"`
+
 
 `console.log("Hello World")`
 

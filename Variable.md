@@ -12,9 +12,10 @@
 ** e8 = 10^8
 
 ### Arithmetic
-`1 + 2 * 3` 
-
-`(1 + 2) * 3`
+```
+1 + 2 * 3
+(1 + 2) * 3
+```
 
 The + and * symbols are called operators. 
 
@@ -26,9 +27,9 @@ and the second stands for multiplication.
 ```
 `Hello World`    
 
-`"Hello World"`
+"Hello World"
 
-`'Hello World'`
+'Hello World'
 ```
 
 `"Hello\nWorld"`

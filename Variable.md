@@ -35,7 +35,7 @@ and the second stands for multiplication.
 ### New line
 `"Hello\nWorld"`
 
-// 
+//Output
 ```
 Hello
 World
@@ -45,7 +45,7 @@ World
 
 `"Hello" + " World"`
 
-//
+//Output
 ```
 Hello World
 ```

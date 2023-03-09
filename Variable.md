@@ -26,7 +26,8 @@ and the second stands for multiplication.
 ## String
 ``` `Hello World`    
 "Hello World"
-'Hello World' ```
+'Hello World' 
+```
 
 `"Hello\nWorld"`
 

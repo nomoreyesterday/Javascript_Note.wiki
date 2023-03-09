@@ -29,7 +29,7 @@ and the second stands for multiplication.
 `'Hello World'`
 
 
-pair of ```, "", ''`
+pair of ````, `""`, `''`
 
 "This is the first line\nAnd this is the second"
 

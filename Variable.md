@@ -29,7 +29,7 @@ and the second stands for multiplication.
 `'Hello World'`
 
 
-"Hello\nWorld"
+`"Hello\nWorld"`
 
 "A newline character is written like \"\\n\"."
 ### Concatenate

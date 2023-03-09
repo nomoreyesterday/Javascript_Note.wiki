@@ -40,7 +40,7 @@ and the second stands for multiplication.
 Hello
 World
 ```
-"A newline character is written like \"\\n\"."
+"A newline character is written like \"\\n\"
 ### Concatenate
 
 `"Hello" + "World"`
